@@ -1,0 +1,230 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#f4f6f9;
+
+}
+
+.container{
+
+    width:80%;
+    margin:30px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+
+}
+
+.login-box{
+
+    width:400px;
+
+    margin:80px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+
+    text-align:center;
+
+}
+
+h1{
+
+    margin-bottom:20px;
+
+    color:#333;
+
+}
+
+h2{
+
+    margin-top:15px;
+
+    margin-bottom:15px;
+
+    color:#444;
+
+}
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+    font-size:16px;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#007BFF;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#0056b3;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+}
+
+table th{
+
+    background:#007BFF;
+
+    color:white;
+
+    padding:12px;
+
+}
+
+table td{
+
+    border:1px solid #ddd;
+
+    padding:12px;
+
+    text-align:center;
+
+}
+
+tr:nth-child(even){
+
+    background:#f8f8f8;
+
+}
+
+.top-menu{
+
+    margin-bottom:20px;
+
+}
+
+.top-menu a{
+
+    text-decoration:none;
+
+    margin-right:20px;
+
+    color:#007BFF;
+
+    font-weight:bold;
+
+}
+
+.top-menu a:hover{
+
+    text-decoration:underline;
+
+}
+
+p{
+
+    margin-top:10px;
+
+}
+
+hr{
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+}
+.btn{
+
+    padding:8px 12px;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:5px;
+
+    margin-right:5px;
+
+    font-size:14px;
+
+}
+
+.edit{
+
+    background:#ffc107;
+
+    color:black;
+
+}
+
+.complete{
+
+    background:#28a745;
+
+}
+
+.delete{
+
+    background:#dc3545;
+
+}
+
+.btn:hover{
+
+    opacity:0.8;
+
+}
